@@ -9,6 +9,7 @@ export const SITE_NAME = 'PlayIQ';
  */
 export const PUBLIC_PAGES: { path: string; priority: number }[] = [
   { path: '/', priority: 1 },
+  { path: '/pricing', priority: 0.9 },
   { path: '/apprentice', priority: 0.9 },
   { path: '/how-it-works', priority: 0.9 },
   { path: '/beta', priority: 0.9 },
@@ -85,6 +86,7 @@ export const APPRENTICE_COURSE_JSON_LD = {
 
 export type PublicMarketingPath =
   | '/'
+  | '/pricing'
   | '/apprentice'
   | '/how-it-works'
   | '/beta'
@@ -152,6 +154,28 @@ export const PUBLIC_PAGE_FAQS: Record<
       question: 'How many spots are available in the Founding Cohort Pilot?',
       answer:
         'PlayIQ is opening 50 spots for the inaugural Founding Cohort launch of Course 1: The Apprentice.',
+    },
+  ],
+  '/pricing': [
+    {
+      question: 'Why is the regular $499/year subscription currently $0?',
+      answer:
+        'PlayIQ is welcoming 50 Founding Cohort families to experience the complete 15-module platform at $0/year (100% off the regular $499/year subscription) in exchange for honest parent and student feedback as we prepare for public launch.',
+    },
+    {
+      question: 'Do I need to enter a credit card to claim the $0 Founding Pass?',
+      answer:
+        'No. We never collect billing details or credit cards for the Founding Cohort pilot, so there are zero surprise renewals or hidden charges.',
+    },
+    {
+      question: 'What is included in the $499/year subscription value?',
+      answer:
+        'Every subscription includes all 15 structured modules (M00–M14), 24/7 effort-gated Socratic coaching with Orion, downloadable PDFs and active-recall worksheets, the Personal AI Tutor & 5-Prompt Assistant Builders, and live Parent Proof Packet telemetry.',
+    },
+    {
+      question: 'What happens after the Founding Cohort period?',
+      answer:
+        'Founding families receive advance notice and founding-member terms before any paid subscription is ever offered—nothing converts or charges automatically.',
     },
   ],
   '/parents': [

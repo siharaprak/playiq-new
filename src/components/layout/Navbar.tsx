@@ -13,6 +13,7 @@ const publicNavLinks = [
   { href: '/how-it-works', label: 'HOW IT WORKS' },
   { href: '/parents', label: 'PARENTS' },
   { href: '/proof', label: 'OUR PROOF' },
+  { href: '/pricing', label: 'PRICING' },
 ];
 
 const studentModuleLinks = [

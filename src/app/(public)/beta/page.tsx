@@ -173,7 +173,10 @@ export default async function Beta({ searchParams }: { searchParams: Promise<{ [
                     <span className="text-[#00c8ff] font-extrabold text-base sm:text-lg">$0 (100% FREE)</span>
                   </h3>
                   <p className="text-slate-300 text-[11px] uppercase tracking-wider mt-1">
-                    Standard Price: <span className="line-through text-slate-500">$199</span> · Founding spots are 100% waived.
+                    Regular Annual Price: <span className="line-through text-slate-400 decoration-red-500">$499/yr</span> · Founding spots are 100% waived.{' '}
+                    <Link href="/pricing" className="text-[#00c8ff] underline hover:text-white">
+                      Compare full value →
+                    </Link>
                   </p>
                 </div>
                 <a

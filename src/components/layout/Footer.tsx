@@ -38,6 +38,7 @@ export function Footer() {
               </div>
 
               <div className="flex flex-wrap justify-center md:justify-end gap-x-8 gap-y-3">
+                <Link href="/pricing" className="text-sm text-[#00c8ff] hover:text-white font-medium transition-colors">Pricing</Link>
                 <Link href="/how-it-works" className="text-sm text-slate-500 hover:text-[#00c8ff] transition-colors">How It Works</Link>
                 <Link href="/parents" className="text-sm text-slate-500 hover:text-[#00c8ff] transition-colors">Parents</Link>
                 <Link href="/contact" className="text-sm text-slate-500 hover:text-[#00c8ff] transition-colors">Contact</Link>

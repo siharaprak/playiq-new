@@ -339,21 +339,36 @@ export default function HomeContent() {
 
           <div className="grid md:grid-cols-2 gap-6 sm:gap-8 text-left font-mono">
             <div className="glass-card p-5 sm:p-8 border-l-4 border-l-[#00c8ff]">
-              <div className="text-xs text-[#00c8ff] font-bold uppercase mb-2">[ PILOT COHORT ]</div>
-              <h4 className="text-lg sm:text-xl text-white font-bold mb-3 sm:mb-4 uppercase">Early Access Free Tier</h4>
+              <div className="text-xs text-[#00c8ff] font-bold uppercase mb-2">[ FOUNDING COHORT • 100% WAIVED ]</div>
+              <h4 className="text-lg sm:text-xl text-white font-bold mb-3 sm:mb-4 uppercase">Founding Beta Annual Pass</h4>
               <p className="text-xs text-slate-400 uppercase leading-relaxed mb-4 sm:mb-6">
-                Exactly 50 spots available. Includes a full 12-week software license, custom AI mentor creation, and live Parent Proof Packet dashboard access.
+                Exactly 50 spots available. Includes all 15 modules, 24/7 Orion AI coaching, custom AI Tutor &amp; Assistant builders, and live Parent Proof Packet access.
               </p>
-              <div className="text-base sm:text-lg text-[#00c8ff] font-bold uppercase tracking-widest">$0 / MONTH</div>
+              <div className="flex items-baseline gap-3">
+                <span className="text-sm text-slate-500 line-through decoration-red-500 font-bold">$499 / YEAR</span>
+                <span className="text-lg sm:text-xl text-[#39ff14] font-extrabold uppercase tracking-widest">$0 / YEAR</span>
+              </div>
             </div>
             <div className="glass-card p-5 sm:p-8 border-l-4 border-l-[#7b4fce]">
-              <div className="text-xs text-[#7b4fce] font-bold uppercase mb-2">[ PUBLIC RELEASE ROADMAP ]</div>
-              <h4 className="text-lg sm:text-xl text-white font-bold mb-3 sm:mb-4 uppercase">Standard Subscription</h4>
+              <div className="text-xs text-[#7b4fce] font-bold uppercase mb-2">[ PUBLIC RELEASE RATE ]</div>
+              <h4 className="text-lg sm:text-xl text-white font-bold mb-3 sm:mb-4 uppercase">Standard Annual Subscription</h4>
               <p className="text-xs text-slate-400 uppercase leading-relaxed mb-4 sm:mb-6">
-                Future pricing model upon system graduation. Includes all core modules, unlimited worksheets, parent portfolios, and dedicated AI compute tokens.
+                Standard annual license upon general release. Includes all 15 core modules, downloadable worksheets, parent portfolios, and dedicated Orion AI coaching.
               </p>
-              <div className="text-base sm:text-lg text-[#7b4fce] font-bold uppercase tracking-widest">Pricing Disclosed Upon V2 Release</div>
+              <div className="flex items-baseline gap-2">
+                <span className="text-base sm:text-lg text-[#c4b5fd] font-bold uppercase tracking-widest">$499 / YEAR</span>
+                <span className="text-xs text-slate-500">($41.58/mo)</span>
+              </div>
             </div>
+          </div>
+
+          <div className="mt-8">
+            <Link
+              href="/pricing"
+              className="inline-flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-widest text-[#00c8ff] hover:text-white border border-[#00c8ff]/40 hover:border-[#00c8ff] px-6 py-3 bg-[#00c8ff]/10 transition-colors"
+            >
+              COMPARE FULL PRICING &amp; $499/YR VALUE →
+            </Link>
           </div>
         </div>
       </section>
