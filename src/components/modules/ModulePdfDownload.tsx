@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import { FileText, Download, CheckCircle2, ShieldCheck, ExternalLink } from 'lucide-react';
+import { FileText, Download, ShieldCheck } from 'lucide-react';
 
 interface ModulePdfDownloadProps {
   moduleNumber: number | 'capstone' | 'master';
@@ -19,7 +19,7 @@ const PDF_DATA: Record<string, { fileName: string; label: string; size: string }
   '6': { fileName: 'Module_6_Student_Text.pdf', label: 'Module 6 Student Guide', size: '283 KB' },
   '7': { fileName: 'Module_7_Student_Text.pdf', label: 'Module 7 Student Guide', size: '278 KB' },
   '8': { fileName: 'Module_8_Student_Text.pdf', label: 'Module 8 Student Guide', size: '278 KB' },
-  '9': { fileName: 'Module_9_Student_Text.pdf', label: 'Module 9 Student Guide', size: '438 KB' },
+  '9': { fileName: 'Module_9_15M_Student_Text.pdf', label: 'Module 9 Personal AI Tutor Build Guide', size: '452 KB' },
   '10': { fileName: 'Module_10_15M_Student_Text.pdf', label: 'Module 10 Tutor Testing Student Guide', size: '394 KB' },
   '11': { fileName: 'Module_11_Student_Text.pdf', label: 'Module 11 Personal Assistant Build Guide', size: '423 KB' },
   '12': { fileName: 'Module_12_Student_Text.pdf', label: 'Module 12 Personal Assistant & Local Memory Guide', size: '434 KB' },

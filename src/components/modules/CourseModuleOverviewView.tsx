@@ -135,7 +135,7 @@ export default async function CourseModuleOverviewView({
       {/* Intro Video (for Modules 3-9 where video asset exists) */}
       {config.videoSrc && <ModuleIntroVideo src={config.videoSrc} title={config.title} />}
 
-      {/* Module 9 Exclusive: 6-File PlayIQ_Tutor_Kit Generator */}
+      {/* Module 9 Exclusive: Step-by-Step PlayIQ_Tutor_Kit Compilation Guide (with Step 1 Green File 2 Export First) */}
       {moduleNum === 9 && stagedRules && (
         <section className="mb-8 space-y-4">
           <Module9TutorGenerator stagedRules={stagedRules} studentName={studentName} />
@@ -153,6 +153,8 @@ export default async function CourseModuleOverviewView({
         showChoices={true}
         showRecordForm={true}
         showBetaFeedback={false}
+        hideKnowledgeExportPanel={moduleNum === 9}
+        hideCheckpointPrompt={moduleNum === 9}
         title={`Module ${moduleNum} • Interactive Lesson Choices & Learning Record`}
       />
 

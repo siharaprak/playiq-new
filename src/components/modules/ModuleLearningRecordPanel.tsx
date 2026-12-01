@@ -123,6 +123,8 @@ export interface ModuleLearningRecordPanelProps {
   showChoices?: boolean;
   showRecordForm?: boolean;
   showBetaFeedback?: boolean;
+  hideKnowledgeExportPanel?: boolean;
+  hideCheckpointPrompt?: boolean;
   activityFilterIds?: string[];
   title?: string;
 }
@@ -133,6 +135,8 @@ export default function ModuleLearningRecordPanel({
   showChoices = true,
   showRecordForm = true,
   showBetaFeedback = false,
+  hideKnowledgeExportPanel = false,
+  hideCheckpointPrompt = false,
   activityFilterIds,
   title,
 }: ModuleLearningRecordPanelProps) {
@@ -392,7 +396,7 @@ export default function ModuleLearningRecordPanel({
       )}
 
       {/* Module 9 Exclusive: Review & Download personal_learning_knowledge_file.md (File 2 of 6) */}
-      {!loading && moduleNumber === 9 && knowledgeFileExport && (
+      {!loading && moduleNumber === 9 && !hideKnowledgeExportPanel && knowledgeFileExport && (
         <section
           className="p-6 rounded-xl border space-y-5"
           style={{ background: 'rgba(16, 185, 129, 0.06)', borderColor: 'rgba(57, 255, 20, 0.4)' }}
@@ -604,7 +608,7 @@ export default function ModuleLearningRecordPanel({
       )}
 
       {/* External Tutor / Assistant Project Checkpoint Prompt */}
-      {!loading && showRecordForm && checkpointPrompt && (
+      {!loading && showRecordForm && !hideCheckpointPrompt && checkpointPrompt && (
         <section
           className="p-6 rounded-xl border space-y-4"
           style={{ background: 'rgba(123, 79, 206, 0.08)', borderColor: 'rgba(123, 79, 206, 0.4)' }}
@@ -767,13 +771,22 @@ export default function ModuleLearningRecordPanel({
                   : 'Save & Confirm Module Learning Record'}
             </button>
             {moduleNumber === 9 && (
-              <button
-                type="button"
-                onClick={handleDownloadKnowledgeFile}
-                className="px-5 py-2.5 rounded-lg border border-[#39ff14] text-[#39ff14] hover:bg-[#39ff14]/10 font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
-              >
-                ⬇ Download personal_learning_knowledge_file.md (File 2 of 6)
-              </button>
+              hideKnowledgeExportPanel ? (
+                <a
+                  href="#step-1-download-knowledge-file"
+                  className="px-5 py-2.5 rounded-lg border border-[#39ff14] text-[#39ff14] hover:bg-[#39ff14]/10 font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
+                >
+                  ↑ Jump to Step 1: Download personal_learning_knowledge_file.md (File 2 of 6)
+                </a>
+              ) : (
+                <button
+                  type="button"
+                  onClick={handleDownloadKnowledgeFile}
+                  className="px-5 py-2.5 rounded-lg border border-[#39ff14] text-[#39ff14] hover:bg-[#39ff14]/10 font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
+                >
+                  ⬇ Download personal_learning_knowledge_file.md (File 2 of 6)
+                </button>
+              )
             )}
           </div>
         </section>

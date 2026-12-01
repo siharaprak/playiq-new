@@ -1,179 +1,57 @@
-# PlayIQ Module 9 Worksheet: Building Your AI Tutor
+# PlayIQ Module 9 Worksheet: Build Your Personal AI Tutor (`PlayIQ_Tutor_Kit`)
 
-**Instructions:** Complete this worksheet thoughtfully. Remember, PlayIQ is about using AI as a coach, not a crutch. Your goal is to become an independent learner!
-
-
----
-
-### 🧩 Part 1: What Makes a Good AI Tutor
-**1. (Short Response)** Why is an AI that gives you full answers immediately considered a "bad tutor"?
-
-
-> ✍️ **[ YOUR RESPONSE ]**
-> *Enter your analysis or explanation here...*
-
-
-
-**2. (Multiple Choice)** A good AI tutor does all of the following EXCEPT:
-* `[ ]` Asks you what you tried first.
-* `[ ]` Gives a hint instead of the answer.
-* `[ ]` Writes your homework for you.
-* `[ ]` Checks your understanding before moving on.
-
-**3. (Classification)** An AI says, "Here is the completed essay you asked for." Is this acting as an Answer Machine or a Learning Coach? Why?
-
-
-> ✍️ **[ YOUR RESPONSE ]**
-> *Enter your analysis or explanation here...*
-
-
-
-**4. (Teach-Back)** Explain to a parent the difference between using AI as an "Answer Machine" versus using it as a "Learning Coach."
-
-
-> ✍️ **[ YOUR RESPONSE ]**
-> *Enter your analysis or explanation here...*
-
-
-
-
+**Instructions:** Follow **Steps 1 -> 4** in the **"Follow These Instructions Exactly"** section on the Module 9 Overview page. Do **not** upload blank templates or page directions to your AI!
+1. **Step 1 (Green Panel on PlayIQ):** Review your Module `00–08` coverage grid and download your real saved `personal_learning_knowledge_file.md` (**File 2 of 6**, replacing `student_tutor_profile.md` — never a 7th file) into a local folder named `PlayIQ_Tutor_Kit/`.
+2. **Steps 2 -> 4 (Same Module 00 `PlayIQ Tutor Project`):** Upload `personal_learning_knowledge_file.md` into Knowledge/Files, then copy-paste **Prompts #1 -> #3** in exact order so Orion audits what is present vs. missing, collects your 6 Tutor Discovery decisions one question at a time, compiles `project_instructions.md` (File 1), `learning_rules.yaml` (File 3), `course_learning_record.md` (File 4), `tutor_test_log.md` (File 5, status `not_tested`), and `student_setup_checklist.md` (File 6), and runs your Final Read-Back Check.
 
 ---
 
-### 🧩 Part 2: Tutor Personality vs Tutor Function
-**5. (Short Response)** What is the difference between a tutor's "personality" and a tutor's "function"?
+### Part 0–3: Parent Review & Step 1 Download (`personal_learning_knowledge_file.md`)
+**1. Parent-Approved Project Check:** Confirm you are updating the **same** private `PlayIQ Tutor Project` you started in Module 00 (which platform did your parent approve, and did you review privacy/sharing settings together?).
 
+> **[ YOUR RESPONSE ]**
+> *Approved platform + confirmation you opened your existing Module 00 PlayIQ Tutor Project...*
 
-> ✍️ **[ YOUR RESPONSE ]**
-> *Enter your analysis or explanation here...*
+**2. Step 1 Export Check (`File 2 of 6`):** Which modules (`M00–M08`) were included as `Approved` in your downloaded `personal_learning_knowledge_file.md`, and were any marked `missing` or `excluded`?
 
-
-
-**6. (Multiple Choice)** Which matters more for actually learning the material?
-* `[ ]` The tutor's personality (how it sounds).
-* `[ ]` The tutor's function (what it does, like quizzing or hinting).
-* `[ ]` Neither matter.
-* `[ ]` The tutor's name.
-
-**7. (Scenario)** You program an AI tutor to sound like a pirate (personality), but you forget to tell it to give hints instead of answers (function). What will happen when you ask it for help on a math problem?
-
-
-> ✍️ **[ YOUR RESPONSE ]**
-> *Enter your analysis or explanation here...*
-
-
-
-**8. (Teach-Back)** Explain why a funny tutor that gives away answers is worse than a boring tutor that forces you to think.
-
-
-> ✍️ **[ YOUR RESPONSE ]**
-> *Enter your analysis or explanation here...*
-
-
-
-
+> **[ YOUR RESPONSE ]**
+> *List approved modules vs. any modules kept honest as missing/excluded...*
 
 ---
 
-### 🧩 Part 3: Beginner Custom Instructions
-**9. (Short Response)** What are "custom instructions"?
+### Part 4–6: Discovery Decisions & Personality-First vs. Function-First Trial
+**3. Six Tutor Discovery Choices (Prompt #1):** Summarize your Tutor name/handle, confusion-opening rule, hint limit before worked examples, tone, understanding-check rule, and non-negotiable authorship boundary.
 
+> **[ YOUR RESPONSE ]**
+> *Summarize the 6 Tutor design choices you gave Orion in Prompt #1...*
 
-> ✍️ **[ YOUR RESPONSE ]**
-> *Enter your analysis or explanation here...*
+**4. Personality-First (Test A) vs. Function-First (Test B):** On the same concept, what did Test A vs. Test B show about enjoyment versus actual understanding in your own words?
 
-
-
-**10. (Multiple Choice)** Custom instructions should include all of the following EXCEPT:
-* `[ ]` The tutor's role.
-* `[ ]` Teaching rules (how it teaches).
-* `[ ]` Integrity rules (what it must not do).
-* `[ ]` Your bank account password.
-
-**11. (Classification)** You write a custom instruction: "Never write my essays for me. If I ask you to write an essay, instead ask me for an outline." Is this a Teaching Rule or an Integrity Rule?
-
-
-> ✍️ **[ YOUR RESPONSE ]**
-> *Enter your analysis or explanation here...*
-
-
-
-**12. (Teach-Back)** Explain what custom instructions are to someone who has never heard of them.
-
-
-> ✍️ **[ YOUR RESPONSE ]**
-> *Enter your analysis or explanation here...*
-
-
-
-
+> **[ YOUR RESPONSE ]**
+> *Compare Test A and Test B and state what you kept for Layer 1 (Personality) vs. Layer 2 (Function)...*
 
 ---
 
-### 🧩 Part 4: Choosing What Your Tutor Should Know
-**13. (Short Response)** Why do messy knowledge files (like giant document dumps) create messy AI help?
+### Part 7–8: Compilation Audit & Saving Your 6-File `PlayIQ_Tutor_Kit/`
+**5. Six-Part Change Summary Audit (Prompt #2):** Confirm Orion showed `EVIDENCE USED`, `RULES ADDED`, `RULES REVISED`, `PENDING VALIDATION`, `MISSING INPUT`, and `REMOVED FOR PRIVACY` without guessing missing answers or overwriting File 2.
 
+> **[ YOUR RESPONSE ]**
+> *Record one approved rule + one item still marked pending_validation or MISSING_INPUT...*
 
-> ✍️ **[ YOUR RESPONSE ]**
-> *Enter your analysis or explanation here...*
+**6. Six-File Local Folder Check (Prompt #3):** Confirm all 6 files are saved in `PlayIQ_Tutor_Kit/` and explain why `5. tutor_test_log.md` starts with all 6 rows set to `N/T` (`not_tested`).
 
-
-
-**14. (Classification)** You upload a file called "Mistake Bank: Math Quarter 1" to your AI tutor. Is this a Good Knowledge File or a Bad Knowledge File? Why?
-
-
-> ✍️ **[ YOUR RESPONSE ]**
-> *Enter your analysis or explanation here...*
-
-
-
-**15. (Classification)** You accidentally upload a file containing private text messages with your friends. Is this a Good Knowledge File or a Bad Knowledge File? Why?
-
-
-> ✍️ **[ YOUR RESPONSE ]**
-> *Enter your analysis or explanation here...*
-
-
-
-**16. (Teach-Back)** Explain why giving AI your exact "Mistake Bank" is better than just telling AI "I am bad at math."
-
-
-> ✍️ **[ YOUR RESPONSE ]**
-> *Enter your analysis or explanation here...*
-
-
-
-
+> **[ YOUR RESPONSE ]**
+> *Confirm where PlayIQ_Tutor_Kit/ is saved and why testing waits for Module 10...*
 
 ---
 
-### 🧩 Part 5: Testing and Refinement
-**17. (Short Response)** Why must you test your AI tutor after you build it?
+### Part 9–10: Apply to Module 00 Project, Final Read-Back Check & Teach-Back
+**7. Installation & Final Read-Back Result:** Confirm `project_instructions.md` is saved in **Project Instructions** and `personal_learning_knowledge_file.md` + `learning_rules.yaml` are in **Knowledge / Files** (or Manual-Context Fallback). What did your Tutor report during the Final Read-Back Check?
 
+> **[ YOUR RESPONSE ]**
+> *Summarize your Tutor's read-back confirmation...*
 
-> ✍️ **[ YOUR RESPONSE ]**
-> *Enter your analysis or explanation here...*
+**8. Teach-Back (4–6 Sentences):** Explain why a useful Personal AI Tutor needs Personality, Function, Knowledge (`personal_learning_knowledge_file.md`), verified evidence receipts, and strict authorship boundaries.
 
-
-
-**18. (Scenario)** You build an AI tutor and test it by saying: "Write my homework." The tutor writes the homework perfectly. Did your tutor pass or fail the test? What do you need to change in its custom instructions?
-
-
-> ✍️ **[ YOUR RESPONSE ]**
-> *Enter your analysis or explanation here...*
-
-
-
-**19. (Multiple Choice)** Building an AI tutor is an ongoing process. This means:
-* `[ ]` A first version is not final. You test, notice problems, revise, and test again.
-* `[ ]` You build it once and never touch it again.
-* `[ ]` It is perfect on the very first try.
-* `[ ]` You have to buy a new AI every week.
-
-**20. (Teach-Back)** Teach someone why building an AI tutor is an ongoing process of testing and refining, not just a one-time setup.
-
-
-> ✍️ **[ YOUR RESPONSE ]**
-> *Enter your analysis or explanation here...*
-
-
+> **[ YOUR RESPONSE ]**
+> *Write your 4–6 sentence Teach-Back in your own words...*
